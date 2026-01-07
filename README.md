@@ -113,6 +113,3 @@ This project highlights:
 * Console-based application design
 
 ---
-
-
-Just tell me 👍
