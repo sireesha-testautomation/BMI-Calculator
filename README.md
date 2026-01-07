@@ -1,7 +1,7 @@
 # BMI-Calculator
 Simple Java BMI Calculator
 
-##  Overview
+###  Overview
 
 This project is a Java-based BMI (Body Mass Index) Calculator** that takes user input for height (feet and inches) and weight (pounds), calculates BMI, and displays the corresponding health category.
 
